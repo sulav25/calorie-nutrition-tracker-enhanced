@@ -1,0 +1,24 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+# Personal user data
+data/users.json
+data/*_Sri.*
+data/goal_*.txt
+data/daily_logs_*.json
+data/*_meals.csv
+# Local data and legacy dataset
+data/*
+!data/.gitkeep
+USDA.csv
